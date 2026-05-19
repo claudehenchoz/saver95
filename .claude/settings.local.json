@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(where rustc *)",
+      "Bash(rustc --version)",
+      "Bash(cargo --version)",
+      "WebSearch",
+      "WebFetch(domain:github.com)"
+    ]
+  }
+}

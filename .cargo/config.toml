@@ -1,0 +1,15 @@
+[build]
+target = "x86_64-pc-windows-msvc"
+rustflags = ["-Zlocation-detail=none", "-Cpanic=immediate-abort"]
+
+[target.x86_64-pc-windows-msvc]
+rustflags = [
+    "-Clink-arg=/MERGE:.rdata=.text",
+    "-Clink-arg=/MERGE:.pdata=.text",
+    "-Clink-arg=/DEBUG:NONE",
+    "-Clink-arg=/EMITPOGOPHASEINFO",
+]
+
+[unstable]
+build-std = ["std", "panic_abort"]
+build-std-features = []
